@@ -1,6 +1,6 @@
 TODO:
 * uložení projektu
-* zoom na vybranou hvězdu
+* zoom na vybranou řadu
 * přidání křivky do seznamu (Add file)
 * hodilo by se i mazání série ze seznamu
 * export dat
