@@ -15,7 +15,7 @@ TODO:
  - [ ] posun fáze někdy záhadně nefunguje, někdy stačí vybrat objekt, někdy přejít na jiný objekt a zase se vrátit
  - [ ] fázová křivka se někdy kreslí hned po zadání periody, někdy se nic nevykreslí dokud se nepřepne objekt
  - [ ] není zcela jasné jak ručně přepsat periodu, slide bar někdy tvrdošíjně vrací původní periodu, musí se zapsat perioda a přejít na jiný objekt aby se zapamatovala
- - [ ] export do .txt nezahrnuje svislé posuny?
+ - [x] export do .txt nezahrnuje svislé posuny? FIXED
  - [ ] možnost střídat fázovou křivku s obrázkem pro vybranou řadu
 
 ADVANCED TODO:
