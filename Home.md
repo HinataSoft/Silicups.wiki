@@ -31,4 +31,4 @@ samozřejmě hned promítla to P a zobrazila by se křivka
  - [ ] zaškrtnuté křivky by se uploadly na server
  - [ ] pokud by tam už byly, tak by se nahradily (asi by se muselo pamatovat
 unikátní id každého pozorování v popisovém souboru?)
- [ ] stávající var.astro.cz ten unikátní id každého pozorování asi nevrací?
+ - [ ] stávající var.astro.cz ten unikátní id každého pozorování asi nevrací?
