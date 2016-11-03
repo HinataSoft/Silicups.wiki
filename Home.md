@@ -26,7 +26,7 @@ ADVANCED TODO:
   - [ ] křivkou
 - [ ] a když bude fit tak funkce orbital estimatoru, navržená minima by se
 samozřejmě hned promítla to P a zobrazila by se křivka
-- [ ] no když už nebude co dělat tak algoritmy Persea pro fázování jsou super :)
+- [ ] no když už nebude co dělat tak algoritmy Persea pro fázování jsou super :) [metoda Schwarzenberg-Czerny](http://users.camk.edu.pl/alex/papers/multih.pdf) 
 - [ ] dále by nebyla špatná funkce "update on var.astro.cz"
  - [ ] zaškrtnuté křivky by se uploadly na server
  - [ ] pokud by tam už byly, tak by se nahradily (asi by se muselo pamatovat
