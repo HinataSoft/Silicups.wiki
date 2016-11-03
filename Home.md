@@ -7,6 +7,7 @@ TODO:
 - [ ] export grafu (eps atd.)
 - [ ] podpora různých barev
 - poznámky ke GUI
+ - [ ] historie zadaných period
  - [ ] přidání objektu: rovnou otevřít dialog (s předvyplněným?) jménem
  - [ ] dialog Add File Series: udělat Ok default control, aby se Enter dialog potvrdil
  - [ ] dialog Add File Series: pamatovat poslední pozici dialogu nebo aspoň otvírat ve středu hlavního okna
