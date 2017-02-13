@@ -1,4 +1,11 @@
-TODO:
+BUGS:
+- [x] export do .txt nezahrnuje svislé posuny? FIXED
+- [ ] v dialogu seznamu souborů po (Re)Scan funguje tlačítko OK (klik i Enter) až na podruhé
+- [ ] posun fáze někdy záhadně nefunguje, někdy stačí vybrat objekt, někdy přejít na jiný objekt a zase se vrátit
+- [ ] fázová křivka se někdy kreslí hned po zadání periody, někdy se nic nevykreslí dokud se nepřepne objekt
+- [ ] není zcela jasné jak ručně přepsat periodu, slide bar někdy tvrdošíjně vrací původní periodu, musí se zapsat perioda a přejít na jiný objekt aby se zapamatovala
+
+TODO FUNKCE:
 - [x] uložení projektu
 - [ ] zoom na vybranou řadu
 - [x] přidání křivky do seznamu (Add file)
@@ -6,19 +13,23 @@ TODO:
 - [x] export dat
 - [ ] export grafu (eps atd.)
 - [ ] podpora různých barev
-- poznámky ke GUI
- - [ ] historie zadaných period
- - [ ] přidání objektu: rovnou otevřít dialog (s předvyplněným?) jménem
- - [ ] dialog Add File Series: udělat Ok default control, aby se Enter dialog potvrdil
- - [ ] dialog Add File Series: pamatovat poslední pozici dialogu nebo aspoň otvírat ve středu hlavního okna
- - [ ] Save Solution přejmenovat na Save Solution As a doplnit jen Save Solution, který uloží právě aktivní solution bez výběru souboru
- - [ ] není zjevné co je vybrané a co ne, některé funkce pracují jen po výběru objektu, vzhled se ale nezmění (prvek listu)
- - [ ] pamatovat si cesty pro Load/Save solution a Export to .txt zvlášť
- - [ ] posun fáze někdy záhadně nefunguje, někdy stačí vybrat objekt, někdy přejít na jiný objekt a zase se vrátit
- - [ ] fázová křivka se někdy kreslí hned po zadání periody, někdy se nic nevykreslí dokud se nepřepne objekt
- - [ ] není zcela jasné jak ručně přepsat periodu, slide bar někdy tvrdošíjně vrací původní periodu, musí se zapsat perioda a přejít na jiný objekt aby se zapamatovala
- - [x] export do .txt nezahrnuje svislé posuny? FIXED
- - [ ] možnost střídat fázovou křivku s obrázkem pro vybranou řadu
+
+TODO GUI:
+- [ ] historie zadaných period / undo periody
+- [ ] přidání objektu: rovnou otevřít dialog (s předvyplněným?) jménem
+- [ ] přidání objektu: hotkey (Ctrl-I?)
+- [ ] přidání objektu: do menu poznamenat že hotkey je F2 a možná alternativně i nějaký Ctrl-R
+- [ ] přidání objektu: možná je dialog přejmenování zbytečně široký?
+- [ ] dialog Add File Series: udělat Ok default control, aby se Enter dialog potvrdil
+- [ ] dialog Add File Series: pamatovat poslední pozici dialogu nebo aspoň otvírat ve středu hlavního okna
+- [ ] Save Solution přejmenovat na Save Solution As a doplnit jen Save Solution, který uloží právě aktivní solution bez výběru souboru
+- [ ] není zjevné co je vybrané a co ne, některé funkce pracují jen po výběru objektu, vzhled se ale nezmění (prvek listu)
+- [ ] pamatovat si cesty pro Load/Save solution a Export to .txt zvlášť
+- [ ] možnost střídat fázovou křivku s obrázkem pro vybranou řadu
+- [ ] dialogy se objevují v taskbaru -- ne že by o něco šlo, ale je to hodně neobvyklé
+- [ ] seřazení dat k objektu podle data
+- [ ] seřazení objektů podle jména
+- [ ] možnost měnit pořadí (posunout nahoru/dolů)
 
 ADVANCED TODO:
 - [ ] seznam minim
