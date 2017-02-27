@@ -16,6 +16,7 @@ TODO FUNKCE:
 
 TODO GUI:
 - [ ] historie zadaných period / undo periody
+- [ ] hotkeys na posun v seznamu řad
 - [ ] přidání objektu: rovnou otevřít dialog (s předvyplněným?) jménem
 - [ ] přidání objektu: hotkey (Ctrl-I?)
 - [ ] přidání objektu: do menu poznamenat že hotkey je F2 a možná alternativně i nějaký Ctrl-R
