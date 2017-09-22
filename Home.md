@@ -1,5 +1,5 @@
 BUGS:
-- [x] export do .txt nezahrnuje svislé posuny? FIXED
+- [x] export do .txt nezahrnuje svislé posuny?
 - [x] v dialogu seznamu souborů po (Re)Scan funguje tlačítko OK (klik i Enter) až na podruhé
 - [ ] posun fáze někdy záhadně nefunguje, někdy stačí vybrat objekt, někdy přejít na jiný objekt a zase se vrátit
 - [ ] fázová křivka se někdy kreslí hned po zadání periody, někdy se nic nevykreslí dokud se nepřepne objekt
@@ -12,17 +12,17 @@ TODO FUNKCE:
 - [x] hodilo by se i mazání série ze seznamu
 - [x] export dat
 - [ ] export grafu (eps atd.)
-- [ ] podpora různých barev
+- [x] podpora různých barev (lze nastavit "Filter", zatím se berou jen C# idenfikátory barev "Red", "Blue" atd.)
 
 TODO GUI:
 - [ ] historie zadaných period / undo periody
-- [ ] hotkeys na posun v seznamu řad
+- [x] hotkeys na posun v seznamu řad (klávesy "Q" a "A")
 - [x] přidání objektu: rovnou otevřít dialog (s předvyplněným?) jménem
 - [x] přidání objektu: hotkey (Ctrl-I?)
-- [ ] přidání objektu: do menu poznamenat že hotkey je F2 a možná alternativně i nějaký Ctrl-R
+- [x] přidání objektu: do menu poznamenat že hotkey je F2 a možná alternativně i nějaký Ctrl-R
 - [ ] přidání objektu: možná je dialog přejmenování zbytečně široký?
 - [x] dialog Add File Series: udělat Ok default control, aby se Enter dialog potvrdil
-- [ ] dialog Add File Series: pamatovat poslední pozici dialogu nebo aspoň otvírat ve středu hlavního okna
+- [x] dialog Add File Series: pamatovat poslední pozici dialogu nebo aspoň otvírat ve středu hlavního okna
 - [x] Save Solution přejmenovat na Save Solution As a doplnit jen Save Solution, který uloží právě aktivní solution bez výběru souboru
 - [ ] není zjevné co je vybrané a co ne, některé funkce pracují jen po výběru objektu, vzhled se ale nezmění (prvek listu)
 - [x] pamatovat si cesty pro Load/Save solution a Export to .txt zvlášť
@@ -30,12 +30,13 @@ TODO GUI:
 - [ ] dialogy se objevují v taskbaru -- ne že by o něco šlo, ale je to hodně neobvyklé
 - [ ] seřazení dat k objektu podle data
 - [ ] seřazení objektů podle jména
-- [x] možnost měnit pořadí (posunout nahoru/dolů) (klávesy Q + A)
+- [ ] možnost měnit pořadí (posunout nahoru/dolů)
 
 ADVANCED TODO:
-- [ ] seznam minim
-  - [ ] vložením (ručně, z var.astro.cz)
-  - [ ] zrcadlovou metodou
+- [x] seznam minim
+  - [x] vložením (ručně)
+  - [x] vložením (z var.astro.cz) (jen při použití importu celého projektu)
+  - [x] zrcadlovou metodou
   - [ ] křivkou
 - [ ] a když bude fit tak funkce orbital estimatoru, navržená minima by se
 samozřejmě hned promítla to P a zobrazila by se křivka
