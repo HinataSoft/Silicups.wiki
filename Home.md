@@ -13,6 +13,9 @@ TODO FUNKCE:
 - [x] export dat
 - [ ] export grafu (eps atd.)
 - [x] podpora různých barev (lze nastavit "Filter", zatím se berou jen C# idenfikátory barev "Red", "Blue" atd.)
+- [ ] lepší Compressed mód -- časově seřazené, se správnými překryvy
+- [ ] Orbital Estimator
+- [ ] více informací k objektu (souřadnice, cross-reference, mag. a B-V, typ proměnnosti)
 
 TODO GUI:
 - [ ] historie zadaných period / undo periody
